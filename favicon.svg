@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="haz" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe9cc" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#ffe9cc" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#1c242b"/>
+  <path d="M25 18H39L54 60H10Z" fill="url(#haz)"/>
+  <rect x="20" y="13" width="24" height="5" rx="1.5" fill="#e9eef0"/>
+</svg>
