@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Alejandro Carrasco","url":"https://alejandrocarrasco.com/","sameAs":["https://www.linkedin.com/in/alejandro-carrasco-7b71b764/"],"brand":[{"@type":"Brand","name":"ILUMA","url":"https://www.ilumaled.com/","sameAs":["https://www.ilumaled.com/","https://www.instagram.com/ilumaperu/","https://www.tiktok.com/@ilumaled.peru"]},{"@type":"Brand","name":"I-LUMEN"},{"@type":"Brand","name":"STRATUS","sameAs":["https://www.instagram.com/stratus.oficial/"]},{"@type":"Brand","name":"American Furniture"}]}
+{"@context":"https://schema.org","@type":"Person","name":"Alejandro Carrasco","url":"https://alejandrocarrasco.com/","jobTitle":"Gerente general","description":"20 años haciendo negocios internacionales con China; gerente general de cuatro empresas que desarrollan, importan y distribuyen productos para el hogar.","image":"https://alejandrocarrasco.com/assets/alejandro-carrasco-avatar.webp","sameAs":["https://www.linkedin.com/in/alejandro-carrasco-7b71b764/"],"brand":[{"@type":"Brand","name":"ILUMA","sameAs":["https://www.instagram.com/ilumaperu/","https://www.tiktok.com/@ilumaled.peru"]},{"@type":"Brand","name":"I-LUMEN"},{"@type":"Brand","name":"STRATUS","url":"https://www.stratusdecor.com/","sameAs":["https://www.instagram.com/stratus.oficial/"]},{"@type":"Brand","name":"American Furniture"}]}
 </script>
 <style>
 :root{
@@ -216,6 +216,10 @@ button{font:inherit;color:inherit}
 .nota-texto{max-width:31em;padding-top:clamp(110px,13vw,180px);font-family:var(--serif);font-size:clamp(22px,2.2vw,29px);line-height:1.5;font-weight:350}
 .nota-texto p + p{margin-top:.85em}
 .firma{margin-top:clamp(34px,3.6vw,48px);font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(36px,3.8vw,52px);line-height:1.1;letter-spacing:-.01em;color:var(--claro)}
+.firma-fila{display:flex;align-items:center;gap:20px;margin-top:clamp(34px,3.6vw,48px)}
+.firma-fila .firma{margin-top:0}
+.avatar{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 1px rgb(238 241 242 / .16)}
+.bio{max-width:36em;margin-top:24px;font-size:16.5px;line-height:1.65;color:var(--claro-2)}
 .firma-lugar{display:block;margin-top:14px;font-family:var(--sans);font-style:normal;font-size:15px;letter-spacing:.01em;color:var(--claro-2)}
 .contacto{display:flex;flex-wrap:wrap;gap:12px 14px;margin-top:clamp(34px,3.6vw,46px)}
 .boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-size:16px;font-weight:500;line-height:1.2;text-decoration:none;transition:background-color .2s ease,border-color .2s ease}
@@ -232,6 +236,9 @@ button{font:inherit;color:inherit}
 .redes .red svg{width:16px;height:16px}
 @media (max-width:520px){
   .contacto .boton{flex:1 1 100%}
+  .avatar{width:60px;height:60px}
+  .firma-fila{gap:16px}
+  .firma-fila .firma{font-size:32px}
 }
 
 @media (max-width:980px){
@@ -272,6 +279,7 @@ button{font:inherit;color:inherit}
   <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></symbol>
   <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M14 3v11.2a3.8 3.8 0 1 1-3.8-3.8M14 3c.4 2.6 2.3 4.5 5 4.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 10.5V17M8 7.4v.1M11.5 17v-6.5M11.5 13.2c0-1.6 1.1-2.7 2.5-2.7s2.4 1 2.4 2.7V17" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.6 5.1 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.1-3.6-8.5S9.6 5.8 12 3.5Z" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
   <symbol id="i-correo" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
   <symbol id="i-tienda" viewBox="0 0 24 24"><path d="M4 9h16l-1.2 10.2a1 1 0 0 1-1 .8H6.2a1 1 0 0 1-1-.8L4 9Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.5 9V7.5a3.5 3.5 0 0 1 7 0V9" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
 </svg>
@@ -334,7 +342,6 @@ button{font:inherit;color:inherit}
         <p class="cuerpo">Downlights, paneles, spots, apliques de interior y exterior, reflectores, colgantes y ventiladores para casas, oficinas y obras. Muchos modelos son tricolor: con un selector eliges luz cálida, neutra o fría.</p>
         <p class="donde">En Sodimac, Falabella.com y ferreterías de Lima y provincias.</p>
         <ul class="enlaces">
-          <li><a class="link" href="https://www.ilumaled.com/">Ver la web de ILUMA</a></li>
           <li><a class="link" href="https://www.sodimac.com.pe/sodimac-pe/marca/ILUMA" target="_blank" rel="noopener">Ver ILUMA en Sodimac</a></li>
           <li><a class="red" href="https://www.instagram.com/ilumaperu/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-instagram"/></svg>Instagram</a></li>
           <li><a class="red" href="https://www.tiktok.com/@ilumaled.peru" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-tiktok"/></svg>TikTok</a></li>
@@ -410,6 +417,7 @@ button{font:inherit;color:inherit}
         <p class="donde">En Sodimac.</p>
         <ul class="enlaces">
           <li><a class="link" href="https://www.sodimac.com.pe/sodimac-pe/marca/STRATUS" target="_blank" rel="noopener">Ver STRATUS en Sodimac</a></li>
+          <li><a class="red" href="https://www.stratusdecor.com/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-web"/></svg>stratusdecor.com</a></li>
           <li><a class="red" href="https://www.instagram.com/stratus.oficial/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-instagram"/></svg>Instagram</a></li>
         </ul>
       </div>
@@ -475,12 +483,16 @@ button{font:inherit;color:inherit}
 
   <section class="nota" id="contacto" aria-labelledby="t-nota">
     <div class="wrap">
-      <h2 class="sr-only" id="t-nota">Una nota de Alejandro Carrasco</h2>
+      <h2 class="sr-only" id="t-nota">Sobre Alejandro Carrasco</h2>
       <div class="nota-texto">
         <p>Detrás de estas marcas hay un equipo en Lima y muchas horas en fábricas de Asia. Lo mío es llevar una buena idea hasta el anaquel: el producto, la fábrica, el empaque y la tienda.</p>
         <p>De vez en cuando acepto un proyecto ajeno: una alianza, una marca que quiere crecer, un producto que necesita fábrica. Si el tuyo va en serio, conversemos.</p>
       </div>
-      <p class="firma">Alejandro Carrasco<span class="firma-lugar">Lima, Perú</span></p>
+      <div class="firma-fila">
+        <img class="avatar" src="assets/alejandro-carrasco-avatar.webp" alt="" width="288" height="288" loading="lazy">
+        <p class="firma">Alejandro Carrasco<span class="firma-lugar">Lima, Perú</span></p>
+      </div>
+      <p class="bio">Alejandro lleva 20 años haciendo negocios internacionales con China. Ha trabajado en empresas multinacionales y peruanas, y hoy es gerente general de cuatro empresas que desarrollan, importan y distribuyen productos para el hogar.</p>
       <div class="contacto">
         <a class="boton boton--claro" href="https://www.linkedin.com/in/alejandro-carrasco-7b71b764/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>Escríbeme por LinkedIn</a>
         <a class="boton boton--borde" href="mailto:info@alejandrocarrasco.com"><svg aria-hidden="true"><use href="#i-correo"/></svg>info@alejandrocarrasco.com</a>
