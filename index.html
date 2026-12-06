@@ -21,9 +21,9 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Alejandro Carrasco","url":"https://alejandrocarrasco.com/","jobTitle":"Gerente general","description":"20 años haciendo negocios internacionales con China; gerente general de cuatro empresas que desarrollan, importan y distribuyen productos para el hogar.","image":"https://alejandrocarrasco.com/assets/alejandro-carrasco.webp","sameAs":["https://www.linkedin.com/in/alejandro-carrasco-7b71b764/"],"brand":[{"@type":"Brand","name":"ILUMA","sameAs":["https://www.instagram.com/ilumaperu/","https://www.tiktok.com/@ilumaled.peru"]},{"@type":"Brand","name":"I-LUMEN"},{"@type":"Brand","name":"STRATUS","url":"https://www.stratusdecor.com/","sameAs":["https://www.instagram.com/stratus.oficial/"]},{"@type":"Brand","name":"American Furniture"}]}
+{"@context":"https://schema.org","@type":"Person","name":"Alejandro Carrasco","url":"https://alejandrocarrasco.com/","sameAs":["https://www.linkedin.com/in/alejandro-carrasco-7b71b764/"],"brand":[{"@type":"Brand","name":"ILUMA","sameAs":["https://www.instagram.com/ilumaperu/","https://www.tiktok.com/@ilumaled.peru"]},{"@type":"Brand","name":"I-LUMEN"},{"@type":"Brand","name":"STRATUS","url":"https://www.stratusdecor.com/","sameAs":["https://www.instagram.com/stratus.oficial/"]},{"@type":"Brand","name":"American Furniture"}]}
 </script>
 <style>
 :root{
@@ -41,6 +41,7 @@
   --neutra:255 241 221;
   --fria:226 238 255;
   --sans:"Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif:"Newsreader", Georgia, "Times New Roman", serif;
   --ancho:1240px;
   --pad:clamp(20px, 5vw, 64px);
 }
@@ -68,7 +69,7 @@ button{font:inherit;color:inherit}
 .nav a:hover{color:var(--claro)}
 .techo{height:1px;background:var(--raya)}
 .escena{position:relative;flex:1;display:flex;flex-direction:column}
-.haces{position:absolute;inset:0;z-index:-1;display:grid;grid-template-columns:repeat(4,1fr);pointer-events:none}
+.haces{position:absolute;inset:0;z-index:-1;display:grid;grid-template-columns:repeat(3,1fr);pointer-events:none}
 .haz{position:relative;animation:encender 1.6s cubic-bezier(.2,.65,.25,1) both;animation-delay:calc(var(--i) * 280ms + 250ms)}
 .haz::before{content:"";position:absolute;top:0;left:50%;width:52px;height:6px;transform:translateX(-50%);background:#2c3740;border-radius:0 0 2px 2px;box-shadow:inset 0 -2px 0 rgb(var(--t) / .95),0 5px 18px rgb(var(--t) / .55)}
 .haz::after{content:"";position:absolute;top:5px;left:50%;width:170%;height:120%;transform:translateX(-50%);
@@ -81,15 +82,13 @@ button{font:inherit;color:inherit}
 @keyframes encender{from{opacity:0}to{opacity:1}}
 .escena:has(.marcas li:nth-child(1) a:is(:hover,:focus-visible)) .haz:nth-child(1)::after,
 .escena:has(.marcas li:nth-child(2) a:is(:hover,:focus-visible)) .haz:nth-child(2)::after,
-.escena:has(.marcas li:nth-child(3) a:is(:hover,:focus-visible)) .haz:nth-child(3)::after,
-.escena:has(.marcas li:nth-child(4) a:is(:hover,:focus-visible)) .haz:nth-child(4)::after{opacity:1}
-.marcas{list-style:none;padding:clamp(150px,25vh,250px) 0 0;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:auto auto;text-align:center}
+.escena:has(.marcas li:nth-child(3) a:is(:hover,:focus-visible)) .haz:nth-child(3)::after{opacity:1}
+.marcas{list-style:none;padding:clamp(150px,25vh,250px) 0 0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto auto;text-align:center}
 .marcas li{display:grid;grid-row:span 2;grid-template-rows:subgrid}
 .marcas a{display:grid;grid-row:span 2;grid-template-rows:subgrid;justify-items:center;align-items:end;padding:8px 12px;text-decoration:none}
 .logo-portada{grid-row:1;height:clamp(34px,4.4vw,64px);width:auto;filter:drop-shadow(0 0 22px rgb(var(--t) / .35))}
 .logo-portada--stratus{height:clamp(30px,3.7vw,54px)}
 .logo-portada--ilumen{height:clamp(26px,3.1vw,46px)}
-.logo-portada--af{height:clamp(22px,2.5vw,36px)}
 .marca{grid-row:1;white-space:nowrap;font-stretch:125%;font-weight:300;font-size:clamp(22px,3.1vw,46px);letter-spacing:.05em;line-height:1;color:#f4f6f6;text-shadow:0 0 30px rgb(var(--t) / .35)}
 .que{grid-row:2;align-self:start;margin-top:16px;font-size:15px;color:var(--claro-2)}
 .pie-portada{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-top:auto;padding-block:56px clamp(32px,6vh,56px)}
@@ -210,39 +209,29 @@ button{font:inherit;color:inherit}
 .via p{margin-top:12px;color:#36414a;text-wrap:pretty}
 .via .link{display:inline-block;margin-top:18px}
 
-/* ---------- Perfil y contacto ---------- */
-.perfil{background:var(--aluminio);color:var(--grafito);border-top:1px solid #d3dadd;padding-block:clamp(88px,10vw,140px)}
-.perfil-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,96px);align-items:center}
-.perfil-foto{margin:0;max-width:420px}
-.perfil-foto img{display:block;width:100%;height:auto;border-radius:3px}
-.perfil h2{font-stretch:112%;font-weight:450;font-size:clamp(32px,3.4vw,48px);line-height:1.05;letter-spacing:-.01em}
-.perfil-cargo{margin-top:12px;font-size:16px;color:var(--acero)}
-.perfil-bio{max-width:34em;margin-top:24px;font-size:clamp(17px,1.35vw,19px);line-height:1.6;text-wrap:pretty}
-.perfil-bio + .perfil-bio{margin-top:14px}
-.alianzas{max-width:34em;margin-top:clamp(32px,3.6vw,44px);padding-top:clamp(26px,3vw,34px);border-top:1px solid #cfd6d9}
-.alianzas h3{font-size:17px;font-weight:600;line-height:1.3}
-.alianzas p{margin-top:8px;color:#36414a}
-.contacto{display:flex;flex-wrap:wrap;gap:12px 14px;margin-top:22px}
+/* ---------- Nota personal y contacto ---------- */
+.nota{position:relative;color:var(--claro);background:var(--noche);border-top:1px solid var(--raya);overflow:hidden;isolation:isolate}
+.nota::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(46% 58% at 14% 0%, rgb(var(--calida) / .16), transparent 72%)}
+.nota::after{content:"";position:absolute;top:0;left:14%;width:52px;height:6px;transform:translateX(-50%);background:#2c3740;border-radius:0 0 2px 2px;box-shadow:inset 0 -2px 0 rgb(var(--calida) / .95),0 5px 18px rgb(var(--calida) / .55)}
+.nota-texto{max-width:31em;padding-top:clamp(110px,13vw,180px);font-family:var(--serif);font-size:clamp(22px,2.2vw,29px);line-height:1.5;font-weight:350}
+.nota-texto p + p{margin-top:.85em}
+.firma{margin-top:clamp(34px,3.6vw,48px);font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(36px,3.8vw,52px);line-height:1.1;letter-spacing:-.01em;color:var(--claro)}
+.firma-lugar{display:block;margin-top:14px;font-family:var(--sans);font-style:normal;font-size:15px;letter-spacing:.01em;color:var(--claro-2)}
+.contacto{display:flex;flex-wrap:wrap;gap:12px 14px;margin-top:clamp(34px,3.6vw,46px)}
 .boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-size:16px;font-weight:500;line-height:1.2;text-decoration:none;transition:background-color .2s ease,border-color .2s ease}
 .boton svg{width:19px;height:19px;flex:none}
-.boton--oscuro{background:var(--noche);color:var(--claro)}
-.boton--oscuro:hover{background:#0f1519}
-.boton--linea{border:1px solid #b6c0c5;color:var(--grafito)}
-.boton--linea:hover{border-color:var(--grafito)}
-.boton:focus-visible{outline:2px solid var(--grafito);outline-offset:3px}
-.pie{background:var(--noche);color:#8d99a0;font-size:14px}
-.pie-fila{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 28px;padding-block:20px 24px}
+.boton--claro{background:var(--claro);color:var(--noche)}
+.boton--claro:hover{background:#fff}
+.boton--borde{border:1px solid rgb(238 241 242 / .32);color:var(--claro)}
+.boton--borde:hover{border-color:rgb(238 241 242 / .75)}
+.boton:focus-visible{outline:2px solid var(--claro);outline-offset:3px}
+.final{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 28px;margin-top:clamp(80px,9vw,120px);padding-block:14px 22px;border-top:1px solid #2f3a43;font-size:14px;color:#8d99a0}
 .redes{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:0 24px}
 .redes .red{font-size:14px;color:#8d99a0}
 .redes .red:hover{color:var(--claro)}
 .redes .red svg{width:16px;height:16px}
-@media (max-width:860px){
-  .perfil-grid{grid-template-columns:1fr}
-  .perfil-foto{max-width:min(300px,72vw)}
-}
 @media (max-width:520px){
   .contacto .boton{flex:1 1 100%}
-}
 }
 
 @media (max-width:980px){
@@ -260,10 +249,9 @@ button{font:inherit;color:inherit}
   .pasos{grid-template-columns:1fr;gap:28px}
 }
 @media (max-width:700px){
-  .marcas{grid-template-columns:1fr 1fr;grid-template-rows:none;row-gap:40px;padding-top:120px}
+  .marcas{grid-template-columns:1fr;grid-template-rows:none;row-gap:34px;padding-top:120px}
   .marcas li{display:block}
-  .marcas a{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
-  .que{font-size:14px;margin-top:12px;align-self:center;text-align:center}
+  .marcas a{display:inline-flex;flex-direction:column;align-items:center}
   .pie-portada{flex-direction:column;align-items:flex-start;gap:14px}
   .vias{grid-template-columns:1fr;gap:36px}
 }
@@ -304,13 +292,11 @@ button{font:inherit;color:inherit}
       <span class="haz" style="--t:var(--neutra);--i:0"></span>
       <span class="haz" style="--t:var(--calida);--i:1"></span>
       <span class="haz" style="--t:var(--fria);--i:2"></span>
-      <span class="haz" style="--t:var(--calida);--i:3"></span>
     </div>
     <ul class="marcas" aria-label="Marcas">
       <li style="--t:var(--neutra)"><a href="#iluma"><img class="logo-portada" src="assets/logo-iluma-white.svg" alt="ILUMA" width="256" height="100"><span class="que">Iluminación técnica</span></a></li>
       <li style="--t:var(--calida)"><a href="#i-lumen"><img class="logo-portada logo-portada--ilumen" src="assets/logo-ilumen-white.svg" alt="I-LUMEN" width="354" height="91"><span class="que">Luz para ambientes</span></a></li>
-      <li style="--t:var(--fria)"><a href="#stratus"><img class="logo-portada logo-portada--stratus" src="assets/logo-stratus-white.svg" alt="STRATUS by American" width="273" height="80"><span class="que">Cocina y baño</span></a></li>
-      <li style="--t:var(--calida)"><a href="#american-furniture"><img class="logo-portada logo-portada--af" src="assets/logo-american-furniture-white.svg" alt="American Furniture" width="831" height="130"><span class="que">Espejos LED</span></a></li>
+      <li style="--t:var(--fria)"><a href="#stratus"><img class="logo-portada logo-portada--stratus" src="assets/logo-stratus-white.svg" alt="STRATUS by American" width="273" height="80"><span class="que">Cocina, baño y espejos LED</span></a></li>
     </ul>
     <div class="pie-portada">
       <h1>Hacemos que lo cotidiano sea extraordinario.</h1>
@@ -488,39 +474,29 @@ button{font:inherit;color:inherit}
     </div>
   </section>
 
-  <section class="perfil" id="contacto" aria-labelledby="t-perfil">
-    <div class="wrap perfil-grid">
-      <figure class="perfil-foto">
-        <img src="assets/alejandro-carrasco.webp" alt="Alejandro Carrasco" width="480" height="600" loading="lazy">
-      </figure>
-      <div class="perfil-texto">
-        <h2 id="t-perfil">Alejandro Carrasco</h2>
-        <p class="perfil-cargo">Fundador y gerente general</p>
-        <p class="perfil-bio">Alejandro lleva 20 años haciendo negocios internacionales con China. Ha trabajado en empresas multinacionales y peruanas, y hoy es gerente general de cuatro empresas que desarrollan, importan y distribuyen productos para el hogar.</p>
-        <p class="perfil-bio">Su especialidad es llevar una buena idea hasta el anaquel: el producto, la fábrica, el empaque y la tienda.</p>
-        <div class="alianzas">
-          <h3>Alianzas y proyectos</h3>
-          <p>Evalúa, de forma selectiva, alianzas con marcas que quieren crecer y productos que necesitan fábrica.</p>
-          <div class="contacto">
-            <a class="boton boton--oscuro" href="https://www.linkedin.com/in/alejandro-carrasco-7b71b764/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>Contactar por LinkedIn</a>
-            <a class="boton boton--linea" href="mailto:info@alejandrocarrasco.com"><svg aria-hidden="true"><use href="#i-correo"/></svg>info@alejandrocarrasco.com</a>
-          </div>
-        </div>
+  <section class="nota" id="contacto" aria-labelledby="t-nota">
+    <div class="wrap">
+      <h2 class="sr-only" id="t-nota">Una nota de Alejandro Carrasco</h2>
+      <div class="nota-texto">
+        <p>Detrás de estas marcas hay un equipo en Lima y muchas horas en fábricas de Asia. Lo mío es llevar una buena idea hasta el anaquel: el producto, la fábrica, el empaque y la tienda.</p>
+        <p>De vez en cuando acepto un proyecto ajeno: una alianza, una marca que quiere crecer, un producto que necesita fábrica. Si el tuyo va en serio, conversemos.</p>
       </div>
+      <p class="firma">Alejandro Carrasco<span class="firma-lugar">Lima, Perú</span></p>
+      <div class="contacto">
+        <a class="boton boton--claro" href="https://www.linkedin.com/in/alejandro-carrasco-7b71b764/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>Escríbeme por LinkedIn</a>
+        <a class="boton boton--borde" href="mailto:info@alejandrocarrasco.com"><svg aria-hidden="true"><use href="#i-correo"/></svg>info@alejandrocarrasco.com</a>
+      </div>
+      <footer class="final">
+        <span>© 2026 Alejandro Carrasco</span>
+        <ul class="redes" aria-label="Las marcas en redes">
+          <li><a class="red" href="https://www.instagram.com/ilumaperu/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-instagram"/></svg>ILUMA en Instagram</a></li>
+          <li><a class="red" href="https://www.tiktok.com/@ilumaled.peru" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-tiktok"/></svg>ILUMA en TikTok</a></li>
+          <li><a class="red" href="https://www.instagram.com/stratus.oficial/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-instagram"/></svg>STRATUS en Instagram</a></li>
+        </ul>
+      </footer>
     </div>
   </section>
 </main>
-
-<footer class="pie">
-  <div class="wrap pie-fila">
-    <span>© 2026 Alejandro Carrasco. Lima, Perú.</span>
-    <ul class="redes" aria-label="Las marcas en redes">
-      <li><a class="red" href="https://www.instagram.com/ilumaperu/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-instagram"/></svg>ILUMA en Instagram</a></li>
-      <li><a class="red" href="https://www.tiktok.com/@ilumaled.peru" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-tiktok"/></svg>ILUMA en TikTok</a></li>
-      <li><a class="red" href="https://www.instagram.com/stratus.oficial/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-instagram"/></svg>STRATUS en Instagram</a></li>
-    </ul>
-  </div>
-</footer>
 
 <script>
 (function () {
